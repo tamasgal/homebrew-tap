@@ -1,8 +1,8 @@
 class Asciirc < Formula
   desc "Terminal Rocket.Chat client in the style of irssi"
   homepage "https://github.com/tamasgal/asciirc"
-  url "https://github.com/tamasgal/asciirc/archive/refs/tags/v.tar.gz"
-  sha256 "a4b1d8f8fbf5bef3c79987d895ec75727e4a2c9afcc30b26816106a64b37ee80"
+  url "https://github.com/tamasgal/asciirc/archive/refs/tags/v1.7.5.tar.gz"
+  sha256 "7a9eaee50e8f41324af45661621feacd312cab2f74fa6179afd7b0b0afc2ef22"
   license "MIT"
 
   depends_on "pkgconf" => :build
